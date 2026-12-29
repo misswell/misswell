@@ -37,20 +37,7 @@
 
 ## 开源协作
 
-### [TokenHub](https://github.com/astaxie/TokenHub) · AI 网关
-
-这些改动来自我的 [11 个已合并 PR](https://github.com/astaxie/TokenHub/pulls?q=is%3Apr+is%3Amerged+author%3Amisswell)。
-
-- **模型接入**　服务商没有模型列表接口时，可以手动添加模型。导入时会自动识别语音合成模型，类型判错了也能改。
-- **模型配置**　可在后台编辑模型说明、推理强度和输入输出类型。删除已发布的模型后，目录里仍保留原来的模板。
-- **计费与配额**　语音合成支持按字符计费，中日韩字符可以按两个字符计算。配额页批量读取用量，减少数据库查询。
-- **协议兼容**　修复了 Claude Code 读取 PDF 后与 OpenAI 兼容接口的对话中断问题。
-- **后台管理**　创建项目或签发 API 密钥时，可以按姓名、邮箱或 ID 搜索负责人。
-- **登录与部署**　管理员登录失败后，按账号和来源地址限制重试频率。控制台可以部署在已有网站的子路径下。
-
-我还提交了[健康检查重试方案](https://github.com/astaxie/TokenHub/pull/478)，建议连续三次检查失败后再停用线路，避免偶发超时影响正常请求。
-
-### 开发工具
+我参与了 [TokenHub](https://github.com/astaxie/TokenHub/pulls?q=is%3Apr+is%3Amerged+author%3Amisswell) 的模型接入、计费和配额管理等功能开发。
 
 我改进了 [OpenIDEA](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+is%3Amerged+author%3Amisswell) 的 Java 构建和调试。
 
