@@ -1,31 +1,46 @@
-# Hi, 我是 misswell 👋
+![misswell，暮色中的 Mac 工作台](./assets/desk.svg)
 
-独立开发者，主要写 macOS 原生应用（Swift / SwiftUI），也做 Web 小工具。
+我是 **misswell**，独立开发者。用 Swift 和 SwiftUI 写 macOS、iOS 应用，也做浏览器扩展。
 
-## 🚀 精选项目
+## Mac 工具箱
 
-几个我长期在维护的项目，按 Star 排序：
+**[MacPilot](https://github.com/misswell/MacPilot)** · [下载](https://github.com/misswell/MacPilot/releases/latest)　从菜单栏查看剪贴板历史、提取截图文字，或把录屏转成 GIF。
 
-- ⭐ **95** [octoman-weibo-backup](https://github.com/misswell/octoman-weibo-backup) —— 微博备份工具（Chrome 扩展）。一键把任意微博用户的公开内容抓成本地 HTML，离线可看；Manifest V3 + `m.weibo.cn` 接口
-- ⭐ **36** [MacPilot](https://github.com/misswell/MacPilot) —— 开源 macOS 菜单栏效率工具箱。Swift 原生、零第三方依赖，一个应用装下 11 个日常功能：按应用的自动退出 / 启动规则、iPhone 与 Apple Watch 蓝牙靠近解锁 Mac（RSSI 双阈值）、⌥Tab 窗口切换、⌘⇧V 剪贴板历史、平滑滚动、画中画、截图贴图、HDR 录屏、输入法自动化、Finder 右键菜单、APFS 透明压缩。Apple 公证签名，免费使用 → **[下载最新版](https://github.com/misswell/MacPilot/releases/latest)**
-- ⭐ **10** [octo-shrink](https://github.com/misswell/octo-shrink) —— 本地图片压缩，拖进去就变小，macOS / Windows / Linux
-- ⭐ **3** [deepseek-sidebar](https://github.com/misswell/deepseek-sidebar) —— Chrome 侧栏一键打开 DeepSeek / 千问 / 智谱 / Kimi / ChatGPT / Gemini，多 AI 同屏对比，还能像 DevTools 一样选页面元素喂给模型
-- ⭐ **2** [ImageViewer](https://github.com/misswell/ImageViewer) —— 替换浏览器默认图片页：缩放、平移、旋转、翻转、打码，原生 JS + Manifest V3
-- ⭐ **1** [AgentSpace](https://github.com/misswell/AgentSpace) —— 给每个 AI agent 一个独立 macOS 账号和桌面，不抢你的键鼠和屏幕
-- ⭐ **1** [DevSweep](https://github.com/misswell/DevSweep) —— 原生 SwiftUI 开发缓存清理：Xcode / Cargo / Gradle / Maven / node_modules / AI agent 缓存，带磁盘树图和后台进程页
-- ⭐ **1** [ClipNest](https://github.com/misswell/ClipNest) —— iPhone / iPad / Mac 的 AI 快速粘贴收件箱，文件夹与 Obsidian 兼容；Mac 端是 VS Code 风格工作区
-- ⭐ **1** [CCRBar](https://github.com/misswell/CCRBar) —— 原生 SwiftUI 菜单栏应用，管理 Claude Code Router 的启停与实时状态
+**[AgentSpace](https://github.com/misswell/AgentSpace)** · [下载](https://github.com/misswell/AgentSpace/releases/latest)　让 AI 在独立的 Mac 桌面上操作应用，不占用你的键盘和鼠标。
 
-## 🧩 参与过的开源项目
+**[DevSweep](https://github.com/misswell/DevSweep)** · [下载](https://github.com/misswell/DevSweep/releases/latest)　查看 Xcode、Node.js 和 AI 编程工具的缓存占用，按需清理。
 
-- ⭐ **3.6k** [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) —— 用 Rust 重写的 IDE，IDEA 风格键位、工具窗口与全局搜索
+**[IdeaLightRun](https://github.com/misswell/IdeaLightRun)** · [下载](https://github.com/misswell/IdeaLightRun/releases/latest)　不用打开 IntelliJ IDEA，就能按原配置启动 Java 项目或跑 JUnit 测试。
 
-## 🧰 其他项目
+## 照片与视频
 
-- ⭐ **4** [deepseek-harness-desk](https://github.com/misswell/deepseek-harness-desk) —— DeepSeek Harness 的跨平台桌面客户端（Tauri v2 + Rust）→ [官网](https://harness.liuguofeng.com/)
-- [dsh-advanced-provider-settings](https://github.com/misswell/dsh-advanced-provider-settings) —— DeepSeek Harness 的高级 provider 配置 UI（headers、UA、重试、超时、vision、reasoning），不用手改 settings.yaml
-- [xfehelper](https://github.com/misswell/xfehelper) · [localstore](https://github.com/misswell/localstore) —— 前端调试小工具
+- **[OctoShrink](https://github.com/misswell/octo-shrink)** · [下载](https://github.com/misswell/octo-shrink/releases/latest)　拖入图片就能在本机批量压缩，支持 macOS、Windows 和 Linux。
+- **[Vimemo 实刻](https://github.com/misswell/Vimemo)**　在 iPhone 或 iPad 上把一段视频做成实况照片，还能自选封面。
+- **[Sevqo](https://github.com/misswell/Sevqo)**　用一句话或一张图搜索本地视频，直接跳到匹配的那一秒。
+
+## 浏览器扩展
+
+- **[Octoman 微博备份](https://github.com/misswell/octoman-weibo-backup)**　把公开微博存成离线可读的 HTML 文件。
+- **[DeepSeek Sidebar](https://github.com/misswell/deepseek-sidebar)**　在 Chrome 侧栏同时问多个 AI，并排比较回答。
+- **[Image Viewer](https://github.com/misswell/ImageViewer)**　直接在浏览器里缩放、旋转图片，给敏感区域打码。
+
+<details>
+<summary>更多工具 · 笔记、AI 和前端调试</summary>
+
+- [ClipNest](https://github.com/misswell/ClipNest)　在 iPhone、iPad 或 Mac 上把剪贴板内容存成笔记，能用 Obsidian 继续编辑。
+- [CCRBar](https://github.com/misswell/CCRBar)　在 Mac 菜单栏启停 Claude Code Router，查看运行状态。
+- [DeepSeek Harness Desk](https://github.com/misswell/deepseek-harness-desk) · [官网](https://harness.liuguofeng.com/)　适用于 macOS、Windows 和 Linux 的 DeepSeek Harness 桌面客户端。
+- [Workspace Extensions](https://github.com/misswell/dsh-advanced-provider-settings)　按最近使用时间排列 DeepSeek Harness 工作区，调整界面缩放比例。
+- [xfehelper](https://github.com/misswell/xfehelper) 和 [localstore](https://github.com/misswell/localstore)　前端调试和本地数据存储工具。
+
+</details>
+
+## 开源协作
+
+我在 [OpenIDEA](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+is%3Amerged+author%3Amisswell) 里改进了 Java 项目的构建和调试，在 [TokenHub](https://github.com/astaxie/TokenHub/pulls?q=is%3Apr+is%3Amerged+author%3Amisswell) 里实现了语音合成按字符计费。
+
+我还给 [Mayoi](https://github.com/sorrycc/Mayoi/pull/140) 和 [ThinkRail](https://github.com/JetBrains/thinkrail/pull/1314) 加了一个小功能，点开链接就能跳到源文件的指定行。
 
 ---
 
-📮 [misswell@foxmail.com](mailto:misswell@foxmail.com) · 觉得项目有用的话，欢迎点个 Star ⭐
+[全部项目](https://github.com/misswell?tab=repositories) · [misswell@foxmail.com](mailto:misswell@foxmail.com)
